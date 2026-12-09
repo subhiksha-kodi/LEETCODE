@@ -4,7 +4,7 @@ class Solution {
         for (int i=0;i<n;i++){
             for (int j=i+1;j<n;j++){
                 if (nums[i]==nums[j]){
-                    int start=j;
+                    int start=i;
                     while (start<n-1){
                         int temp=nums[start];
                         nums[start]=nums[start+1];
