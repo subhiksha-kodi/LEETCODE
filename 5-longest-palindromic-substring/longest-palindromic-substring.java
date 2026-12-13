@@ -1,16 +1,15 @@
 class Solution {
     public String longestPalindrome(String s) {
         int n=s.length();
+        int max=0;
         String res=new String();
-        int max=-1;
         for (int i=0;i<n;i++){
             for (int j=i;j<n;j++){
-                String str=s.substring(i,j+1);
-                int left=0;
-                int right=str.length()-1;
+                int left=i;
+                int right=j;
                 boolean flag=true;
                 while (left<=right){
-                    if (str.charAt(left)!=str.charAt(right)){  
+                    if (s.charAt(left)!=s.charAt(right)){
                         flag=false;
                         break;
                     }
@@ -18,9 +17,9 @@ class Solution {
                     right--;
                 }
                 if (flag==true){
-                    if (str.length()>max){
-                        max=str.length();
-                        res=str;
+                    if (j-i+1>max){
+                        max=j-i+1;
+                        res=s.substring(i,j+1);
                     }
                 }
             }
