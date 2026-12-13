@@ -8,7 +8,6 @@ class Solution {
         for (char[] chr:res){
             Arrays.fill(chr,'.');
         }
-
         int new_row=old_col-1;
         int new_col=0;
 
