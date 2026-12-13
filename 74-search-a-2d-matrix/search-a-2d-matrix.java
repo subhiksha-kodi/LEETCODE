@@ -3,7 +3,8 @@ class Solution {
         int m=matrix.length;
         int n=matrix[0].length;
 
-        int left=0, right=m*n-1;
+        int left=0;
+        int right=m*n-1;
 
         while (left<=right){
             int mid=(left+right)/2;
