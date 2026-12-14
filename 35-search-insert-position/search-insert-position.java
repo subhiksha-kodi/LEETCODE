@@ -3,7 +3,6 @@ class Solution {
         int n=nums.length;
         int left=0;
         int right=n-1;
-        int res=0;
 
         while (left<=right){
             int mid=(left+right)/2;
@@ -17,14 +16,6 @@ class Solution {
                 right=mid-1;
             }
         }
-
-        if (nums[n-1]<target) return n;
-        if (nums[0]>target) return 0;
-        for (int i=1;i<n;i++){
-            if (nums[i-1]<target && nums[i]>target){
-                res=i;
-            }
-        }
-        return res;
+        return left;
     }
 }
