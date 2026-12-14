@@ -9,7 +9,7 @@ class Solution {
             int mid=(left+right)/2;
             if (mid%2==1) mid-=1;
             if (nums[mid]==nums[mid+1]) left=mid+2;
-            else right=mid;
+            else right=mid-1;
         }
         return nums[left];
     }
