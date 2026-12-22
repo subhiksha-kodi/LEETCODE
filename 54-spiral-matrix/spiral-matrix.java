@@ -1,6 +1,5 @@
 class Solution {
     public List<Integer> spiralOrder(int[][] matrix) {
-        List<Integer> res=new ArrayList<>();
         int m=matrix.length;
         int n=matrix[0].length;
 
@@ -8,6 +7,8 @@ class Solution {
         int right=n-1;
         int top=0;
         int bottom=m-1;
+
+        List<Integer> res=new ArrayList<>();
 
         while (left<=right && top<=bottom){
             for (int i=left;i<=right;i++){
