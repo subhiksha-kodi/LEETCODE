@@ -1,7 +1,8 @@
 class Solution {
     public List<String> summaryRanges(int[] nums) {
-        List<String> res=new ArrayList<>();
         int n=nums.length;
+
+        List<String> res=new ArrayList<>();
 
         for (int i=0;i<n;i++){
             int start=nums[i];
