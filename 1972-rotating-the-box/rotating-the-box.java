@@ -5,9 +5,10 @@ class Solution {
 
         char[][] res=new char[old_col][old_row];
 
-        for (char[] chr:res){
-            Arrays.fill(chr,'.');
+        for (char[] ch: res){
+            Arrays.fill(ch,'.');
         }
+
         int new_row=old_col-1;
         int new_col=0;
 
@@ -17,6 +18,7 @@ class Solution {
                     res[new_row][new_col]='#';
                     new_row--;
                 }
+
                 if (boxGrid[i][j]=='*'){
                     res[j][new_col]='*';
                     new_row=j-1;
