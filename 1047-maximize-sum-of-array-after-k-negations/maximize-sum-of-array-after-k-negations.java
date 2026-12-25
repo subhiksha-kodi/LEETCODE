@@ -14,7 +14,6 @@ class Solution {
         if (k%2!=0){
             nums[0]=nums[0]*-1;
         }
-
         int sum=0;
         for (int i=0;i<n;i++){
             sum+=nums[i];
