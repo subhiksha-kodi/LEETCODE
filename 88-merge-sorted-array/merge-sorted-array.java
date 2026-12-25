@@ -5,12 +5,13 @@ class Solution {
             nums1[i]=nums2[c++];
         }
 
-        for (int i=0;i<n+m;i++){
-            for (int j=0;j<n+m-i-1;j++){
+        for (int i=0;i<m+n;i++){
+            for (int j=0;j<m+n-1;j++){
                 if (nums1[j]>nums1[j+1]){
                     int temp=nums1[j];
                     nums1[j]=nums1[j+1];
-                    nums1[j+1]=temp;                }
+                    nums1[j+1]=temp;
+                }
             }
         }
     }
