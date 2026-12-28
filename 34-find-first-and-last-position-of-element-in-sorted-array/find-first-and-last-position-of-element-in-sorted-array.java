@@ -1,14 +1,14 @@
 class Solution {
     public int[] searchRange(int[] nums, int target) {
-        int n=nums.length;
-        int[] res=new int[2];
-        Arrays.fill(res,-1);
+        int[] res=new int[]{-1,-1};
 
+        int n=nums.length;
         int left=0;
         int right=n-1;
 
         while (left<=right){
-            int mid=(left+right)/2;
+            int mid=left+(right-left)/2;
+
             if (nums[mid]==target){
                 res[0]=mid;
                 right=mid-1;
@@ -25,7 +25,8 @@ class Solution {
         right=n-1;
 
         while (left<=right){
-            int mid=(left+right)/2;
+            int mid=left+(right-left)/2;
+            
             if (nums[mid]==target){
                 res[1]=mid;
                 left=mid+1;
